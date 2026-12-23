@@ -1,0 +1,7 @@
+interface:
+  display_name: "Brand Intelligence"
+  short_description: "Fetch and verify a full brand design reference pack"
+  default_prompt: "Use $brand-intelligence to research this brand, retrieve its public official assets, verify Canva typography, and build the complete designer handoff pack."
+
+policy:
+  allow_implicit_invocation: true
