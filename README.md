@@ -3,9 +3,9 @@
 **Type a company or brand name. The agent runs the complete research workflow.**
 
 Examples:
-- `Vietnam Airlines`
-- `ITA Airways`
-- `Lufthansa`
+- `Google`
+- `Claude`
+- `OpenAI`
 - `Apple`
 
 The intended behavior is not to return another prompt. The brand name itself triggers entity resolution, live research, official asset discovery, typography verification, Canva font matching, color extraction, industry-specific reference hunting, asset downloading where accessible, and a designer-ready report pack.
